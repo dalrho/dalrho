@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Harold 👋</h1>
 <p align="center">
-  Full Stack Learner • Future AI Researcher
+  Full Stack • Data Scientist
 </p>
 
 ---
@@ -8,9 +8,7 @@
 ##  Who Am I?
 
 -  Currently learning **Full Stack Web Development**
--  Strong interest in **Mathematics & AI Research**
--  Exploring how systems scale — from backend to infrastructure
--  Building projects to understand **real-world architectures**
+-  Strong interest in **Data Science & AI Research**
 -  Curious about **LLMs, optimization, and intelligent systems**
 -  Fun fact: I do my best thinking while daydreaming at night
 
@@ -53,7 +51,6 @@
 
 -  **AI + Math Exploration**
   - OCR + LLM integrations
-  - Understanding model behavior (not just using APIs)
   - Mathematical foundations behind AI
 
 ---
