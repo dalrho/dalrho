@@ -10,7 +10,6 @@
 -  Currently learning **Full Stack Web Development**
 -  Strong interest in **Data Science & AI Research**
 -  Curious about **LLMs, optimization, and intelligent systems**
--  Fun fact: I do my best thinking while daydreaming at night
 
 ---
 
